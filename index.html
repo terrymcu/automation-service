@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>企業流程自動化與 Excel / Google Sheets 客製化開發</title>
+    <script type="text/javascript" nonce="89e8e80c2a804be7bf597f0e6e5" src="//local.adguard.org?ts=1796400537767&amp;type=content-script&amp;dmn=contribution.usercontent.google.com&amp;url=https%3A%2F%2Fcontribution.usercontent.google.com%2Fdownload%3Fc%3DCgxiYXJkX3N0b3JhZ2USUBINcmVzcG9uc2VfZGF0YRo_CjA4ZTk2OWFiZTQ5YjJkNDFjMDAwNjYxZDEyMTFjNDgzNDAxNTY5OGIzN2YyNzM2YjASCxIHEKO6rav8BhgB%26filename%3Dindex.html%26opi%3D103135050&amp;app=msedge.exe&amp;css=3&amp;js=1&amp;rel=1&amp;rji=1&amp;sbe=1"></script><script type="text/javascript" nonce="89e8e80c2a804be7bf597f0e6e5" src="//local.adguard.org?ts=1796400537767&amp;name=AdGuard%20Extra&amp;type=user-script"></script><script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Hero Section -->
+    <header class="bg-slate-900 text-white py-16 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block bg-blue-600/20 text-blue-300 text-sm font-medium px-3 py-1 rounded-full mb-4 border border-blue-500/30">
+                專為中小企業與電商團隊打造的微自動化服務
+            </span>
+            <h1 class="text-3xl md:text-5xl font-bold tracking-tight mb-6 leading-tight">
+                把每天重複的複製貼上，<br class="hidden md:inline">變成一鍵完成的自動化流程
+            </h1>
+            <p class="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto mb-8">
+                不需要花大錢買笨重的 ERP 系統。透過 Google Apps Script、Excel VBA 與 Python，幫您解決對帳、報價、資料清洗與表單串接痛點。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#demos" class="bg-blue-600 hover:bg-blue-500 text-white font-medium px-6 py-3 rounded-lg transition shadow-lg">
+                    查看實戰展示案例
+                </a>
+                <a href="#pricing" class="bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium px-6 py-3 rounded-lg border border-slate-700 transition">
+                    了解服務方案與報價
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Pain Points -->
+    <section class="py-14 px-6 max-w-5xl mx-auto">
+        <h2 class="text-2xl font-bold text-center mb-10">您是否也遇到這些日常困擾？</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-blue-600 font-bold text-lg mb-2">📄 報價單與合約手動填寫</div>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    每次報價都要複製舊檔案、改抬頭、算金額、手動轉存 PDF 再寄信，不僅耗時還容易算錯數字或忘記改客戶名稱。
+                </p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-blue-600 font-bold text-lg mb-2">📊 多平台報表格式混亂</div>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    蝦皮、官網、門市 POS 匯出的 Excel 欄位名稱與日期格式全都不一樣，每週光整理合併、刪除重複單就花掉半天。
+                </p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-blue-600 font-bold text-lg mb-2">🔔 跨系統通知漏接延誤</div>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    客戶填完 Google 表單或線上詢價後，還要人工定時打開後台檢查，無法即時自動發送 Email 或 LINE 通知給業務團隊。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demos -->
+    <section id="demos" class="py-14 px-6 bg-white border-y border-slate-200">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">雲端實戰展示作品（Demo）</h2>
+                <p class="text-slate-600">以下皆為實際可運作的自動化工具架構，可依照您的現有表格格式客製調整</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Demo 1 -->
+                <div class="border border-slate-200 rounded-2xl p-7 bg-slate-50 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full">Google Sheets 自動化</span>
+                            <span class="text-slate-400 text-sm">案例 #01</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">一鍵生成正式 PDF 報價單與自動歸檔</h3>
+                        <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                            在試算表輸入客戶與品項資料後，點擊自訂選單即可自動套用標準商用版面、計算金額、匯出無格線 A4 PDF 存至雲端硬碟，並自動回寫檔案連結與處理狀態。
+                        </p>
+                        <ul class="text-sm text-slate-700 space-y-2 mb-6">
+                            <li>✅ 支援單筆即時產出與多筆批次處理</li>
+                            <li>✅ 隔離暫存分頁機制，絕不破壞原始範本版面</li>
+                            <li>✅ 可選配自動夾帶 PDF 寄送客戶信箱</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/spreadsheets/d/1_yD9-GsAxwoaq2dcy5Dx4q8WmIJ-c-ttBEWHjwmpn_A/edit" target="_blank" class="block text-center bg-slate-900 hover:bg-slate-800 text-white font-medium py-2.5 px-4 rounded-lg transition">
+                        開啟 Google 試算表範本 →
+                    </a>
+                </div>
+
+                <!-- Demo 2 -->
+                <div class="border border-slate-200 rounded-2xl p-7 bg-slate-50 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full">資料清洗與對帳</span>
+                            <span class="text-slate-400 text-sm">案例 #02</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">多通路訂單報表一鍵合併與異常清洗</h3>
+                        <p class="text-slate-600 text-sm mb-4 leading-relaxed">
+                            自動掃描多個門市與電商平台報表，自動清除前後多餘空白、統一日期格式（YYYY-MM-DD）、將文字金額轉為純數值，並自動過濾重複訂單與無效零數量列。
+                        </p>
+                        <ul class="text-sm text-slate-700 space-y-2 mb-6">
+                            <li>✅ 自動產生「清洗備註」標記每筆資料修正細節</li>
+                            <li>✅ 內建「執行日誌」完整記錄讀取與剔除筆數</li>
+                            <li>✅ 支援重複執行防呆，確保總表資料零重複</li>
+                        </ul>
+                    </div>
+                    <a href="https://docs.google.com/spreadsheets/d/1_Lc--qNGA2DzDqY5IDz2CxFwshLq2tS7_Q1UICmbnkg/edit" target="_blank" class="block text-center bg-slate-900 hover:bg-slate-800 text-white font-medium py-2.5 px-4 rounded-lg transition">
+                        開啟 Google 試算表範本 →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing & Process -->
+    <section id="pricing" class="py-14 px-6 max-w-5xl mx-auto">
+        <h2 class="text-2xl md:text-3xl font-bold text-center mb-3">透明化服務方案</h2>
+        <p class="text-slate-600 text-center mb-10">一次性買斷開發，無需按月支付高額軟體訂閱費</p>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white border border-slate-200 rounded-xl p-6">
+                <h3 class="font-bold text-lg mb-1">輕量腳本 / 公式優化</h3>
+                <div class="text-2xl font-bold text-blue-600 mb-4">NT$ 3,000 <span class="text-sm font-normal text-slate-500">起</span></div>
+                <ul class="text-sm text-slate-600 space-y-2.5 mb-6">
+                    <li>• 單一工作表自動化按鈕 / 巨集</li>
+                    <li>• 複雜函數重構與跨表自動查詢</li>
+                    <li>• 基礎資料格式清洗與防呆驗證</li>
+                    <li>• 附完整圖文操作說明手冊</li>
+                </ul>
+            </div>
+
+            <div class="bg-white border-2 border-blue-600 rounded-xl p-6 shadow-md relative">
+                <span class="absolute -top-3 right-4 bg-blue-600 text-white text-xs font-bold px-2.5 py-0.5 rounded">最受歡迎</span>
+                <h3 class="font-bold text-lg mb-1">標準流程串接自動化</h3>
+                <div class="text-2xl font-bold text-blue-600 mb-4">NT$ 6,000 <span class="text-sm font-normal text-slate-500">起</span></div>
+                <ul class="text-sm text-slate-600 space-y-2.5 mb-6">
+                    <li>• 表單收單 → 自動轉存 PDF 報價/合約</li>
+                    <li>• 多個 Excel / CSV 檔案自動合併對帳</li>
+                    <li>• Email / LINE Notify 自動通知派發</li>
+                    <li>• 含 14 天免費微調與售後保固</li>
+                </ul>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl p-6">
+                <h3 class="font-bold text-lg mb-1">客製化進階整合</h3>
+                <div class="text-2xl font-bold text-blue-600 mb-4">NT$ 12,000 <span class="text-sm font-normal text-slate-500">起</span></div>
+                <ul class="text-sm text-slate-600 space-y-2.5 mb-6">
+                    <li>• 進銷存 / 簡易客戶管理看板開發</li>
+                    <li>• Python 本地端批次爬蟲與系統串接</li>
+                    <li>• 權限分級與排程自動化備份</li>
+                    <li>• 含遠端教學與完整原始碼交付</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-12 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-3">不確定您的流程適不適合自動化？</h2>
+            <p class="text-sm text-slate-400 mb-6">
+                歡迎將您的需求或現有表格（可先將機密數據改為假資料）傳給我，免費為您評估可行性與報價。
+            </p>
+            <div class="inline-block bg-slate-800 border border-slate-700 rounded-lg px-6 py-4 text-left text-sm">
+                <p class="mb-1"><strong class="text-white">聯絡信箱：</strong> terrymcu@gmail.com</p>
+                <p><strong class="text-white">服務時間：</strong> 週一至週日（24 小時內快速回覆評估）</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
